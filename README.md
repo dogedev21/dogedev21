@@ -14,7 +14,7 @@ A lot of what I build comes from seeing a problem, thinking *"I could probably a
 
 # 🥇 Featured Projects
 
-## SAMS Nexus
+## [SAMS Nexus](https://github.com/dogedev21/SAMS-Nexus-Public)
 
 **SAMS Nexus** is a privately hosted Discord operations and personnel management platform built with **Node.js, Discord.js, and MariaDB**.
 
