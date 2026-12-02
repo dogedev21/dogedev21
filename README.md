@@ -37,4 +37,4 @@ Built in **Lua** and designed to be easy to modify for different servers and wor
 # ✉️ Contact Me
 
 **GitHub:** [dogedev21](https://github.com/dogedev21)  
-**Email:** [dogeisgaming21@gmail.com](mailto:dogeisgaming21@gmail.com)
+**Email:** [doge@dogedevworks.app](mailto:doge@dogedevworks.app)
